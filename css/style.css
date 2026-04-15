@@ -505,9 +505,9 @@ p {
 
     /* ================= HERO (WELCOME) ================= */
     .welcome {
-        margin-top: -280px;
+        margin-top: 0px;
         /* фикс: не отрываем от header */
-        padding-top: 20px;
+        padding-top: 120px;
         padding-bottom: 60px;
         height: auto;
     }
@@ -578,11 +578,23 @@ p {
 
     .product__card {
         width: 90%;
-        padding: 40px 20px;
-        text-align: left;
-        /* FIX: Burger King не в центре */
+        min-height: auto;
+        padding: 30px 20px;
+        height: auto;
         background-position: center;
 
+    }
+
+    .product__card:nth-child(even) {
+        padding: 30px 20px !important;
+    }
+
+    .product__title {
+        font-size: 22px;
+    }
+
+    .product__desc {
+        font-size: 14px;
     }
 
     /* ================= FEEDBACK ================= */
