@@ -124,7 +124,8 @@ p {
 }
 
 .welcome__text {
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
 }
 
 .welcom__subtitle {
@@ -416,6 +417,7 @@ p {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+
 }
 
 .footer__logo {
@@ -478,4 +480,165 @@ p {
 
 .footer__socials-link+.footer__socials-link {
     margin-left: 8px;
+}
+
+
+
+@media (max-width: 500px) {
+
+    /* ================= HEADER ================= */
+    .header .container {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .header__list {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .header .btn {
+        display: none;
+    }
+
+    /* ================= HERO (WELCOME) ================= */
+    .welcome {
+        margin-top: -280px;
+        /* фикс: не отрываем от header */
+        padding-top: 20px;
+        padding-bottom: 60px;
+        height: auto;
+    }
+
+    .welcome__text {
+        width: 100%;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .welcome__title {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .welcome__desc {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* ================= FOOD LIST ================= */
+    .food-list {
+        padding: 50px 0;
+    }
+
+    .food-list .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .food-list__card {
+        width: 90%;
+    }
+
+    /* ================= ORDER ================= */
+    .order .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding-right: 0;
+    }
+
+    .borger__img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .order__text {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-width: auto;
+    }
+
+    .order__title {
+        font-size: 24px;
+    }
+
+    /* ================= PRODUCT ================= */
+    .product {
+        padding: 80px 0;
+    }
+
+    .product .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product__card {
+        width: 90%;
+        padding: 40px 20px;
+        text-align: left;
+        /* FIX: Burger King не в центре */
+        background-position: center;
+
+    }
+
+    /* ================= FEEDBACK ================= */
+    .feedback .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .feedback__desc {
+        font-size: 14px;
+        margin: 20px 0;
+    }
+
+    /* ================= DOWNLOAD ================= */
+    .download .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .download__title {
+        font-size: 22px;
+    }
+
+    /* ================= FOOTER ================= */
+    .footer .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer__contacts {
+        align-items: center;
+    }
+
+    .footer__list {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer__socials {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+    }
+
+    .footer__socials-icons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
 }
